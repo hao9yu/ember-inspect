@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+.DS_Store
+Thumbs.db
+*.pdb
+*.log
+.env
+.env.*
+.idea/
+.vscode/
+dist/
+*.zip
+apps/ember-inspect/src-tauri/target

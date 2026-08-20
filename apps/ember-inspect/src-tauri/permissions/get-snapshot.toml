@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-get-snapshot"
+description = "Allow one-shot hardware snapshot from the existing Rust collectors."
+commands.allow = ["get_snapshot"]

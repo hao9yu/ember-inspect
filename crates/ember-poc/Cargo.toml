@@ -1,0 +1,16 @@
+[package]
+name = "ember-poc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "ember-poc"
+path = "src/main.rs"
+
+[dependencies]
+ember-collect = { workspace = true }
+ember-model = { workspace = true }
+ember-normalize = { workspace = true }
+serde_json = { workspace = true }
